@@ -1,4 +1,3 @@
-
 * [Glenn Bech - Java guru](http://glennbech.com)
 * [Jakob Ehn - ALM MVP, ALM Ranger](http://geekswithblogs.net/jakob)
 * [Terje Sandstrøm - ALM MVP](http://geekswithblogs.net/terje)
@@ -8,3 +7,4 @@
 * [Natalia An - ALM](http://il-adan.blogspot.no)
 
  
+[[Home|Inmeta-on-Github]]
