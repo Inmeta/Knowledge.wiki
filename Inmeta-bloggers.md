@@ -2,6 +2,7 @@
 
 * [Glenn Bech - Java guru](http://glennbech.com)
 * [Jakob Ehn - ALM MVP, ALM Ranger](http://geekswithblogs.net/jakob)
+* [David Blomqvist - Architect, Scrum Master](http://geekswithblogs.net/blomqvist)
 * [Terje Sandstrøm - ALM MVP](http://geekswithblogs.net/terje)
 * [Jonny Bekkum - .Net](http://jonnybekkum.wordpress.com)
 * [Lars Joakim Nilsson - ALM Manager](http://larzjoakimnilzzon.blogspot.no)
