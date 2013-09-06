@@ -8,5 +8,6 @@
 * [Lars Joakim Nilsson - ALM Manager](http://larzjoakimnilzzon.blogspot.no)
 * [Martin S. Johansen - ALM, .Net, WPF](http://geekswithblogs.net/martinsj)
 * [Natalia An - ALM](http://il-adan.blogspot.no)
+* [Thomas Eyde - .Net, Unit Testing](http://akadubi.blogspot.no/index.html)
 
  
