@@ -1,4 +1,4 @@
-[[Home|Inmeta-on-Github]]
+[[Home|Knowledgebase]]
 
 * [Glenn Bech - Java guru](http://glennbech.com)
 * [Jakob Ehn - ALM MVP, ALM Ranger](http://geekswithblogs.net/jakob)
