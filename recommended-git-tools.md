@@ -13,3 +13,5 @@ Note that you can use these tools alone or together.
 [Git GUI](http://git-scm.com/downloads/guis) 
 
 [GitHub for Windows](http://windows.github.com/)  If you only use GitHub as a repo.
+
+[/bin/git](Git client for *NIX)
