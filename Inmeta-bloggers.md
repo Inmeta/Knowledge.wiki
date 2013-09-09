@@ -1,6 +1,6 @@
 [[Home|Knowledgebase]]
 
-* [Glenn Bech - Java guru](http://glennbech.com)
+* [Glenn Bech - Java evangelist](http://glennbech.com)
 * [Jakob Ehn - ALM MVP, ALM Ranger](http://geekswithblogs.net/jakob)
 * [David Blomqvist - Architect, Scrum Master](http://geekswithblogs.net/blomqvist)
 * [Terje Sandstrøm - ALM MVP](http://geekswithblogs.net/terje)
