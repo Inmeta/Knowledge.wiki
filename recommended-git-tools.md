@@ -15,3 +15,5 @@ Note that you can use these tools alone or together.
 [GitHub for Windows](http://windows.github.com/)  If you only use GitHub as a repo.
 
 [/bin/git](Git client for *NIX)
+
+[Git-TF](https://gittf.codeplex.com/) Connect/Migrate TFSVC to Git   [Download here](http://www.microsoft.com/en-us/download/details.aspx?id=30474)
