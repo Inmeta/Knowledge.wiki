@@ -2,7 +2,7 @@
 
 On this wiki you will find the public Inmeta Knowledgebase, how-to guides, best practices, lists of useful stuff, links to blogs, and even some open projects with source code. 
 
-
+[[VS2013 Community Day]]
 
 [[Inmeta Bloggers]]  There is a lot of information contained in these blogs.  
 
