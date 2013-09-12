@@ -4,6 +4,7 @@ Inmeta employees are involved in several open source projects.  Some of them are
 
 [NUnit Visual studio adapter](https://launchpad.net/nunit-vs-adapter)    Terje Sandstrøm - Test adapter for Visual Studio for using NUnit as an integrated test framework in VS
 
-[CSLA .NET](http://cslanet.com)  Jonny Bekkum
+[CSLA .NET](http://cslanet.com)  Jonny Bekkum (core dev team member)
 
-[CSLA .NET Contrib](http://cslacontrib.codeplex.com)  Jonny Bekkum
+[CSLA .NET Contrib](http://cslacontrib.codeplex.com)  Jonny Bekkum (project coordinator)
+
