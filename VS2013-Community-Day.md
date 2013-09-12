@@ -8,6 +8,7 @@ We could not cover all the new features - time did not allow, so things like bet
 
 Below we have added some useful links from the presentations and material presented. 
 
+[[KnowledgeBase]] Inmeta Knowledge Base
    
 **Git**:
 
