@@ -1,5 +1,6 @@
 # Welcome to the [Inmeta Consulting](http://www.inmeta.no) knowledge base
 
+
 On this wiki you will find the public Inmeta Knowledgebase, how-to guides, best practices, lists of useful stuff, links to blogs, and even some open projects with source code. 
 
 [[VS2013 Community Day]]
