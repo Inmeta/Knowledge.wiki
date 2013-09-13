@@ -5,7 +5,7 @@ Session 1 was showing off the VS 2013 features that can make your development mo
 Session 2 was a walk through the new features, with a special focus on Git in TFS 2013 and InRelease release management, by [Terje Sandstrom](http://geekswithblogs.net/terje), [Jakob Ehn](http://geekswithblogs.net/jakob) and [Lars J. Nilsson](http://larzjoakimnilzzon.blogspot.no).
 ![](http://i.imgur.com/tFwuPMj.jpg)
 
-We could not cover all the new features - time did not allow, so things like better Typescript support, XAML intellisense for WPF - including databinding, the very cool browser linking feature, was stuff left out.  But don't despair :  See this cool [Channel9 video](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-2013-Release-Candidate) showing off this stuff and even some more, and even [this one](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-2013-IDE)  for the IDE enhancements.  
+We could not cover all the new features - time did not allow, so things like better Typescript support, XAML intellisense for WPF - including databinding, the very cool browser linking feature, was stuff left out.  But don't despair :  See this cool [Channel9 video](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-2013-Release-Candidate) showing off this stuff and even some more, and even [this one](http://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Visual-Studio-2013-IDE)  for the IDE enhancements.    
 
 Below we have added some useful links from the presentations and material presented. 
 
