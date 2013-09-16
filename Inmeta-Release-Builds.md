@@ -1,4 +1,3 @@
-# Inmeta Release Builds #
 To deploy your projects to a test och production environment, you need to setup a Release Build in TFS. The main purposes of this build type is to:
 
 - Version all you assemblies
