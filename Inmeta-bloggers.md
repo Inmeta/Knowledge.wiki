@@ -1,4 +1,3 @@
-[[Home|Knowledgebase]]
 
 * [Dervis Mansuroglu - Senior Software Engineer, Java](http://blog.dervis.nu)
 * [Glenn Bech - Java evangelist](http://glennbech.com)
