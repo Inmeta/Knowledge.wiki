@@ -9,6 +9,9 @@ We could not cover all the new features - time did not allow, so things like bet
 
 Below we have added some useful links from the presentations and material presented. 
 
+Presentasjoner:
+[Del 1, Hvordan øke leveransehastigheten.](http://www.slideshare.net/larsjoakimnilsson/hvordan-ke-leveransehastigheten-gjennom-kontinuerlig-leveranse)
+
 [[KnowledgeBase]] Inmeta Knowledge Base
 
 [Feature edition comparison and news in VS2013](http://www.microsoft.com/visualstudio/eng/products/compare)
