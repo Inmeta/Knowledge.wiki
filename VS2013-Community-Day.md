@@ -19,6 +19,7 @@ Presentasjoner:
 [Feature edition comparison and news in VS2013](http://www.microsoft.com/visualstudio/eng/products/compare)
    
 **Git**:
+
 [Git TFS2013 presentation](https://github.com/Inmeta/Knowledge/wiki/files/Git-TFS-2013.pptx "Git TFS2013 presentation")
 
 Credits to:  
