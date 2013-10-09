@@ -12,11 +12,14 @@ Below we have added some useful links from the presentations and material presen
 Presentasjoner:
 [Del 1, Hvordan øke leveransehastigheten.](http://www.slideshare.net/larsjoakimnilsson/hvordan-ke-leveransehastigheten-gjennom-kontinuerlig-leveranse)
 
+
+
 [[KnowledgeBase]] Inmeta Knowledge Base
 
 [Feature edition comparison and news in VS2013](http://www.microsoft.com/visualstudio/eng/products/compare)
    
 **Git**:
+[https://github.com/Inmeta/Knowledge/wiki/files/Git-TFS-2013.pptx](https://github.com/Inmeta/Knowledge/wiki/files/Git-TFS-2013.pptx "Git TFS2013 presentation")
 
 Credits to:  
 [Richard Banks](http://www.Richard-banks.org)
