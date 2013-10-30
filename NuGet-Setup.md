@@ -42,4 +42,4 @@ The easiest way to get this in is to use the Enable Restore option above.
 
 **Tip**:
 
-There is a possibility for an an annoying error if you use ReSharper, see here for this issue:  [[ReSharper-Nuget Issue|wiki/How to fix a Resharper NuGet annoying error]]
+There is a possibility for an an annoying error if you use ReSharper, see here for this issue:  [[ReSharper-Nuget Issue|How to fix a Resharper NuGet annoying error]]
