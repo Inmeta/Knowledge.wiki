@@ -1,8 +1,10 @@
 **How to set up NuGet in a  solution**
 
-Stay on NuGet 2.6 until further notice.  
 
-Nuget 2.7 has changed the way it works with regards to restore - to a better way, but it is not fully supported by TFS build yet. We will come back with how to work around that real soon.
+
+Nuget 2.7 has changed the way it works with regards to restore - to a better way, but it is not fully supported by TFS build yet. 
+If you use the nuget.target file as mentioned below, it will not hit you. 
+We will fix the build templates soon so that you don't need to do the Enable Restore described below.  
 
 When setting up NuGet in a solution:
 
@@ -26,4 +28,18 @@ Or, go to Tools/Options, and check the box as shown below:
 When you work with packages, use the Solution Package Manager (from f.e. Tools/Library Package Manager).  Choose Manage packages from there to add the packages to multiple projects by need, or to download others. 
 If there is a need to download updates, you will get information about that in the same dialog.
 
+If you use a Git repo, ensure you have the packages folder in the .gitignore file.
+
+If you use the TFS VC, you need a nuget.config file with an appropriate setting:
  
+   ` <?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <solution>
+    <add key="disableSourceControlIntegration" value="true" />
+  </solution>`
+ 
+The easiest way to get this in is to use the Enable Restore option above.
+
+**Tip**:
+
+There is a possibility for an an annoying error if you use ReSharper, see here for this issue:  [How to fix a Resharper Nuget annoying error]
