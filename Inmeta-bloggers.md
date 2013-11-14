@@ -1,4 +1,3 @@
-
 * [Dervis Mansuroglu - Senior Software Engineer, Java](http://blog.dervis.nu)
 * [Glenn Bech - Java evangelist](http://glennbech.com)
 * [Jakob Ehn - ALM MVP, ALM Ranger](http://geekswithblogs.net/jakob)
@@ -9,5 +8,6 @@
 * [Martin S. Johansen - ALM, .Net, WPF](http://geekswithblogs.net/martinsj)
 * [Natalia An - ALM](http://il-adan.blogspot.no)
 * [Thomas Eyde - .Net, Unit Testing](http://akadubi.blogspot.no/index.html)
+* [Reidar Husmo - SharePoint](geekswithblogs.net/norgean)
 
  
