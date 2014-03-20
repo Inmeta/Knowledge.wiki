@@ -8,6 +8,6 @@
 * [Martin S. Johansen - ALM, .Net, WPF](http://geekswithblogs.net/martinsj)
 * [Natalia An - ALM](http://il-adan.blogspot.no)
 * [Thomas Eyde - .Net, Unit Testing](http://akadubi.blogspot.no/index.html)
-* [Reidar Husmo - SharePoint](geekswithblogs.net/norgean)
+* [Reidar Husmo - SharePoint](http://geekswithblogs.net/norgean)
 * [Mads Hoel - Senior Consultant, Java](http://mhoel.github.io)
  
