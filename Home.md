@@ -15,6 +15,8 @@ On this wiki you will find the public Inmeta Knowledgebase, how-to guides, best 
 
 [[NuGet Setup]] How to set up Nuget in a VS Solution for automatic restore
 
+[[Best Practices]] Best practices for frameworks and API's.
+
 
 These pages are based on the [Eristic Principle](http://www.conservapedia.com/Eristic_principle "Eristic Principle"), and contains information "organized" according to that.  
   
