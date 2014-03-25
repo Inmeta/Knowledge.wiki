@@ -21,7 +21,7 @@ Under construction.....
 	Code First
 
 		Domain Modelling
-			virtual !! 
+			virtual
 		Mapping
 		Stored Procedures
 		Views
