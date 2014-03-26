@@ -7,8 +7,10 @@ Under construction.....
 	Entity Framework
 
 		General
+https://github.com/Inmeta/Knowledge/wiki/Best-Practices-%5C--Entity-Framework-%5C-Repositories
+		
+			Repositories
 			Performance
-			Repository patterns
 			Unit Testing
 				Code First
 				Model-/Db First
