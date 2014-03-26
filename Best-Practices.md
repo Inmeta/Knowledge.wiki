@@ -1,24 +1,26 @@
 Under construction.....
 
+![alt text](https://github.com/Inmeta/Knowledge/blob/master/best-practices/images/Repository.png?raw=true "Logo Title Text 1")
+
 	ASP.Net MVC
 
 	Entity Framework
 
-	General
-		Performance
-		Repository patterns
-		Unit Testing
-			Code First
-			Model-/Db First
-		Test Factory
-		Sample Data / Static Data
+		General
+			Performance
+			Repository patterns
+			Unit Testing
+				Code First
+				Model-/Db First
+				Test Factory
+			Sample Data / Static Data
 		Deployment
 
-	DB First
+		DB First
 
-	Model First
+		Model First
 
-	Code First
+		Code First
 
 		Domain Modelling
 			virtual
@@ -29,14 +31,3 @@ Under construction.....
 		Custom Conventions
 
 
-```c#
-if (x == 10)
-{
- y = 5;
-}
-```
-
-```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
