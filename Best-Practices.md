@@ -1,6 +1,6 @@
 ASP.Net MVC
 
-[Test[Entity Framework]]
+[[Entity Framework]](Best Practices\Entity Framework)
 
 
 
