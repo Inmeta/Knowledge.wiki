@@ -1,26 +1,22 @@
-###General
+##General
 
 [Repositories](Best-Practices%5CEntity-Framework%5CRepositories)
 
-	Performance
+Performance
 
-	Unit Testing
+###Unit Testing
+	Code First
+	Model-/Db First
+	Test Factory
+	Sample Data / Static Data
 
-		Code First
+Deployment
 
-		Model-/Db First
+##DB First
 
-		Test Factory
+##Model First
 
-		Sample Data / Static Data
-
-	Deployment
-
-DB First
-
-Model First
-
-Code First
+##Code First
 
 	Domain Modelling
 	
