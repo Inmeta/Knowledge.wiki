@@ -29,8 +29,14 @@ Under construction.....
 		Custom Conventions
 
 
-'''C#
+```c#
 if (x == 10)
 {
  y = 5;
 }
+```
+
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
