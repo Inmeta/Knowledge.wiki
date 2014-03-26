@@ -1,4 +1,4 @@
-###General
+**General**
 *[Repositories](Best-Practices%5CEntity-Framework%5CRepositories)
 *Performance
 *Unit Testing
@@ -8,11 +8,11 @@
 **Sample Data / Static Data
 *Deployment
 
-###DB First
+**DB First**
 
-###Model First
+**Model First**
 
-##Code First
+**Code First**
 *Domain Modelling
 *Mapping
 *Stored Procedures
