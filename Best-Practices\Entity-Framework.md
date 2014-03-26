@@ -5,10 +5,10 @@
 Performance
 
 ###Unit Testing
-	Code First
-	Model-/Db First
-	Test Factory
-	Sample Data / Static Data
+*Code First
+*Model-/Db First
+*Test Factory
+*Sample Data / Static Data
 
 Deployment
 
