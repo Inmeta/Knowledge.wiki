@@ -1,6 +1,6 @@
 **General**
 
-- [Repositories](Best-Practices%5CEntity-Framework%-5CRepositories)
+- [Repositories](Best-Practices%5CEntity-Framework%5CRepositories)
 - Performance
 - Unit Testing
 	- Code First
