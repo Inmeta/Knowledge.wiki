@@ -1,6 +1,5 @@
 General
-	[[Best Practices\Entity Framework\Repositories]]
-	Repositories
+	[Repositories](Best-Practices%5CEntity-Framework%5CRepositories)
 	Performance
 	Unit Testing
 		Code First
