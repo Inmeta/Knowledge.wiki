@@ -8,7 +8,7 @@ Under construction.....
 
 		General
 https://github.com/Inmeta/Knowledge/wiki/Best-Practices-%5C--Entity-Framework-%5C-Repositories
-		
+		[[Best Practices \ Entity Framework - Repositories]]
 			Repositories
 			Performance
 			Unit Testing
