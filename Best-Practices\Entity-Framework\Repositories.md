@@ -1,17 +1,45 @@
-The intension of creating a repository is to create an abstraction between the [data layer](http://msdn.microsoft.com/en-us/library/ee658127.aspx) and the layer above (typically the [business layer](http://msdn.microsoft.com/en-us/library/ee658103.aspx)). The repository is basically responsible for CRUD of entities in a [Unit of Work pattern](http://www.martinfowler.com/eaaCatalog/unitOfWork.html). Usually the repositories implement a repository for each entity, so that responsibility is clear (SRP) which makes the logic easy to understand. In Entity Framework, the DbContext is responsible holding the transactions and commits to the database, so enforcing correct handeling of the DBContext is important in order to make the intension of the repository work. 
+<small>Written by [Martin S. Johansen](mail:martins.johansen@inmeta.com)</small> 
+
+The intension of creating a repository is to create an abstraction between the [data layer](http://msdn.microsoft.com/en-us/library/ee658127.aspx) and the layer above (typically the [business layer](http://msdn.microsoft.com/en-us/library/ee658103.aspx)). The repository is basically responsible for CRUD of entities in a [Unit of Work pattern](http://www.martinfowler.com/eaaCatalog/unitOfWork.html). Usually the repositories implement a repository for each entity, so that responsibility is clear (SRP) which makes the logic easy to understand. In Entity Framework, the DbContext is responsible holding the transactions and commits to the database, so enforcing correct handeling of the DBContext is important in order to make the intension of the repository work.
+
 
 ![](https://github.com/Inmeta/Knowledge/blob/master/best-practices/images/Repository.png?raw=true)
+
 
 There are different ways to implement EF repositories:
 
 
-1. FULL ENCAPSULATION - Encapsulate all CRUD operations in a repository class, isolation the caller from the database
+**1. FULL ENCAPSULATION** : Encapsulate all CRUD operations in a repository class as mthods in the repository, isolation the caller from doing direct queries against the database.
 
-2. NO ENCAPSULATION - Expose IDbSet/IQueryable from the repository, letting the caller LINQ-query entities as they see fit  
+*Pros* 
 
-3. PARTIAL ENCAPSULATION - A mix between 1. and 2.
+- Easy to understand and use. 
+- Isolation 
+- SRP of database query optimization
+
+*Cons* 
+
+- Rigid, requires methods for the simplest CRUD. 
+- Requires lot of code, difficult to refactor when entities changes
 
 
+**2. NO ENCAPSULATION** : Expose IDbSet/IQueryable from the repository, letting the caller LINQ-query entities as they see fit  
+
+*Pros*
+
+- Flexible & powerful LINQ expressions
+- Requires very little code, easy to maintain and refactor
+
+*Cons*
+
+- Can be difficult to use for caller, especially in complex entity relationship scenarios  
+- Caller is responsible of calling database queries correctly
+
+
+**3. PARTIAL ENCAPSULATION** : A mix between 1. and 2. The IDbSet is exposed for basic CRUD, but includes methods in repository for complex queries. 
+
+
+<br>
 All of these implementations implements Unit of Work, and all rely on DbContext and all can be genericly written with a base class doing the ground work. The only difference beeing is whether the DBSet is exposed or not.
 
 
@@ -51,37 +79,15 @@ public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEnti
 		dbContext.SaveChanges();
 	}
 }
+
 ```
 
 
-## Full encapsulation ##
+
+
+
+## Repository to repository dependance ##
  
-The intent is to isolate CRUD directed at EF for the caller, giving the repository responsibility and in 100% control of how the data is fetched and persisted against the database.
+Some times, a repository can be in need of CRUD that is another repository responsibility. A common mistake is to instanciate the other repository from within the repository itself. If you do that, [inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) will be brolen and mocking or faking for test will not work. A better approach is to dependency inject the dependant repository in construction by the IoC framework. Now, suppose RepositoryA is dependant on RepositoryB,
 
-Eksample
-
-
-
-**Pros**
-
-- Easy to understand and use
-- Isolation
-- SRP of database query optimization
-
-**Cons**
-
-- Rigid, requires methods for the simplest CRUD
-- Requires lot of code, difficult to refactor when entities changes
-
-## No encapsulation ##
-
-**Pros**
-
-- Flexible & powerful LINQ expressions
-- Requires very little code, easy to maintain and refactor
-
-**Cons**
-
-- Can be difficult to use, especially in complex entity relationship scenarios  
-- Caller is responsible of calling database queries correctly
 
