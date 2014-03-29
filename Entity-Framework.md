@@ -1,7 +1,7 @@
 **General**
 
 - [Repositories](Repositories)
-- [Performance|Performance]
+- [[Performance|Performance]]
 - Unit Testing
 	- Code First
 	- Model-/Db First
