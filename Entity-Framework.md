@@ -1,6 +1,6 @@
 **General**
 
-- [Repositories](Repositories)- 
+- [Repositories](Repositories)
 - [Performance|Performance]
 - Unit Testing
 	- Code First
