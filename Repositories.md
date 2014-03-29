@@ -84,10 +84,31 @@ public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEnti
 
 
 
-
-
 ## Repository to repository dependance ##
  
-Some times, a repository can be in need of CRUD that is another repository responsibility. A common mistake is to instanciate the other repository from within the repository itself. If you do that, [inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) will be brolen and mocking or faking for test will not work. A better approach is to dependency inject the dependant repository in construction by the IoC framework. Now, suppose RepositoryA is dependant on RepositoryB,
+Some times, a repository can be in need of CRUD that is another repository responsibility. A common mistake is to instanciate the other repository from within the repository itself. If you do that, [inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) will be broken and mocking or faking for test will not work. A better approach is to dependency inject the dependant repository in construction by the IoC framework. Now, suppose RepositoryA is dependant on RepositoryB, the construct of Repository can be done like this:
 
+
+``` c#
+
+public class RepositoryA : RepositoryBase<A>
+{
+	RepositoryB repositoryB; 
+
+	protected RepositoryA(DbContext dbContext, RepositoryB repositoryB) : base(dbContext)
+	{
+		this.repositoryB = repositoryB;
+	}
+
+	public void MethodCallingRepositoryB()
+	{
+		...
+		repositoryB.MyQuery(),
+		...
+	}
+}
+
+```
+
+In the bootstrapping of the IoC container, simply register both repositories. Unity IoC framework will automatically inject the repository in the constructor.
 
