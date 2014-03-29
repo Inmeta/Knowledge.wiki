@@ -3,7 +3,7 @@
 The intension of creating a repository is to create an abstraction between the [data layer](http://msdn.microsoft.com/en-us/library/ee658127.aspx) and the layer above (typically the [business layer](http://msdn.microsoft.com/en-us/library/ee658103.aspx)). The repository is basically responsible for CRUD of entities in a [Unit of Work pattern](http://www.martinfowler.com/eaaCatalog/unitOfWork.html). Usually the repositories implement a repository for each entity, so that responsibility is clear (SRP) which makes the logic easy to understand. In Entity Framework, the DbContext is responsible holding the transactions and commits to the database, so enforcing correct handeling of the DBContext is important in order to make the intension of the repository work.
 
 
-![](https://github.com/Inmeta/Knowledge/blob/master/best-practices/images/Repository.png?raw=true)
+![](http://i.imgur.com/ghaJMNh.png)
 
 
 There are different ways to implement EF repositories:
