@@ -4,9 +4,54 @@ The intension of creating a repository is to create an abstraction between the [
 
 There are different ways to implement EF repositories:
 
-1) FULL ENCAPSULATION: Encapsulate all CRUD operations in a repository class, isolation the caller from the database
-2) NO ENCAPSULATION: Expose IDbSet/IQueryable from the repository, letting the caller LINQ-query entities as they see fit  
-3) PARTIAL ENCAPSULATION: A mix between 1. and 2.
+
+1. FULL ENCAPSULATION - Encapsulate all CRUD operations in a repository class, isolation the caller from the database
+
+2. NO ENCAPSULATION - Expose IDbSet/IQueryable from the repository, letting the caller LINQ-query entities as they see fit  
+
+3. PARTIAL ENCAPSULATION - A mix between 1. and 2.
+
+
+All of these implementations implements Unit of Work, and all rely on DbContext and all can be genericly written with a base class doing the ground work. The only difference beeing is whether the DBSet is exposed or not.
+
+
+
+``` c#
+
+public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEntity : class
+{
+	private readonly DbContext dbContext;
+
+	public IDbSet<TEntity> Set { get; private set; } // For full encapsulation, the getter should be private
+
+	protected RepositoryBase(DbContext dbContext)
+	{
+		this.dbContext = dbContext;
+		Set = dbContext.Set<TEntity>();
+	}
+
+	public TEntity Add(TEntity entity)
+	{
+		return Set.Add(entity);
+	}
+
+	public TEntity Remove(TEntity entity)
+	{
+		return Set.Remove(entity);
+	}
+
+	public TEntity Edit(TEntity entity)
+	{
+		dbContext.Entry(entity).State = EntityState.Modified;
+		return entity;
+	}
+
+	public void SaveChanges()
+	{
+		dbContext.SaveChanges();
+	}
+}
+```
 
 
 ## Full encapsulation ##
@@ -39,5 +84,4 @@ Eksample
 
 - Can be difficult to use, especially in complex entity relationship scenarios  
 - Caller is responsible of calling database queries correctly
-
 
