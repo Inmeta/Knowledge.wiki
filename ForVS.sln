@@ -5,8 +5,6 @@ VisualStudioVersion = 12.0.30219.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{790CD7CC-E8E9-46AF-BF3E-1215B8C29B92}"
 	ProjectSection(SolutionItems) = preProject
-		Best-Practices.md = Best-Practices.md
-		Entity-Framework.md = Entity-Framework.md
 		Home.md = Home.md
 		How-to-fix-a-Resharper-NuGet-annoying-error.md = How-to-fix-a-Resharper-NuGet-annoying-error.md
 		Inmeta-bloggers.md = Inmeta-bloggers.md
@@ -14,7 +12,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		Open-Source-Projects.md = Open-Source-Projects.md
 		Performance.md = Performance.md
 		recommended-git-tools.md = recommended-git-tools.md
-		Repositories.md = Repositories.md
 		Test.md = Test.md
 		Visual-Studio-and-Tools-you-need-to-install.md = Visual-Studio-and-Tools-you-need-to-install.md
 		VS2013-Community-Day.md = VS2013-Community-Day.md
@@ -24,6 +21,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BestPracticesFiles", "BestP
 	ProjectSection(SolutionItems) = preProject
 		Best-Practices.md = Best-Practices.md
 		Entity-Framework.md = Entity-Framework.md
+		Performance.md = Performance.md
 		Repositories.md = Repositories.md
 	EndProjectSection
 EndProject
