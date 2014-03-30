@@ -107,7 +107,7 @@ public class BookRepository : RepositoryBase<Book>, IBooks
 {
 	public BookRepository(BookshopDbContext dbContext) : base(dbContext) { }
 
-	public IEnumerable<Book> GetBookByAuthor(Author author)
+	public IEnumerable<Book> GetBooksByAuthor(Author author)
 	{
 		return Set.Include(b => b.Authors).AsNoTracking().Where(b => b.Authors.All(a => a.Id == author.Id));
 	}
@@ -119,7 +119,7 @@ public class BookRepository : RepositoryBase<Book>, IBooks
 <br>
 
 
-## Repository to repository dependency ##
+## Repository to repository dependencies ##
  
 Some times, a repository can be in need of CRUD that is another repository responsibility. A common mistake is to instanciate the other repository from within the repository itself. If you do that, [inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) will be broken and mocking or faking for test will not work. A better approach is to dependency inject the dependant repository in construction by the IoC framework. Now, suppose RepositoryA is dependant on RepositoryB, the construct of Repository can be done like this:
 
