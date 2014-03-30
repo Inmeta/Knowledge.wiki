@@ -2,7 +2,7 @@
 
 The performance of Entity Framework has evolved since the first versions, since version 4.1 the performance has steadily been getting better. EF is till a young ORM compared to other [ORM](http://en.wikipedia.org/wiki/Object-relational_mapping)s but with version 6.1 the performance is finally getting there. Still, there are some need-to-know techniques in order to get EF to perform. There is a different techniques regarding Code First / Model First / Database First, but all variants share the same API for calling queries, and all use deferred execution and all use the same LINQ-provider and the extension methods for calling the database. There are som scenarios where database views or stored procedures can/must be used in order to get good performance.
 
-## The basics - Deffered execution ##
+## The basics - Deferred execution ##
 
 Calling a [repository](Repositories)-query and using ToList or ToArray will force the query to execute to the database and fetch all data to memory. This is fine if you really want all the data in memory, but sometimes you really only need a few rows and not all the data in every row. Some expressions cannot be evaluated and converted to SQL, using ToList before the expression seems like the only possibility, but one can use Select() to avoid this.
 
