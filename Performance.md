@@ -78,8 +78,14 @@ var matches = bookRepository.Set.AsNoTracking().ToList().Where(b => b.Title.Cont
 
 These methods execute much faster than adding or removing a single object at a time because, by default, Entity Framework calls DetectChanges in each Add and Remove method. With the Range methods, you can handle multiple objects while DetectChanges is called only once, improving performance dramatically. 
 
+## Use TPH (Table per Hierarchy) (Code First) ##
+
+(ToDo)
+
 ## Database indexes ##
 
+(ToDo)
 
 ## Database views and stored procedures ##
 
+(ToDo)
