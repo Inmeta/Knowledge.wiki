@@ -10,7 +10,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Wiki", "Wiki", "{790CD7CC-E
 		Inmeta-bloggers.md = Inmeta-bloggers.md
 		NuGet-Setup.md = NuGet-Setup.md
 		Open-Source-Projects.md = Open-Source-Projects.md
-		Performance.md = Performance.md
 		recommended-git-tools.md = recommended-git-tools.md
 		Visual-Studio-and-Tools-you-need-to-install.md = Visual-Studio-and-Tools-you-need-to-install.md
 		VS2013-Community-Day.md = VS2013-Community-Day.md

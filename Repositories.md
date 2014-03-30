@@ -9,18 +9,18 @@ The intension of creating a repository is to create an abstraction between the [
 There are different ways to implement EF repositories:
 
 
-**1. FULL ENCAPSULATION** : Encapsulate all CRUD operations in a repository class as mthods in the repository, isolation the caller from doing direct queries against the database.
+**1. FULL ENCAPSULATION** : Encapsulate all CRUD operations in a repository class as methods in the repository, isolation the caller from doing direct queries against the database.
 
 *Pros* 
 
 - Easy to understand and use. 
-- Isolation 
 - SRP of database query optimization
 
 *Cons* 
 
 - Rigid, requires methods for the simplest CRUD. 
 - Requires lot of code, difficult to refactor when entities changes
+- Difficult to optimize for every caller-scenario
 
 
 **2. NO ENCAPSULATION** : Expose IDbSet/IQueryable from the repository, letting the caller LINQ-query entities as they see fit  
@@ -43,7 +43,7 @@ There are different ways to implement EF repositories:
 All of these implementations implements Unit of Work, and all rely on DbContext and all can be genericly written with a base class doing the ground work. The only difference beeing is whether the DBSet is exposed or not.
 
 
-
+**The generic repository baseclass**
 ``` c#
 
 public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEntity : class
@@ -82,9 +82,44 @@ public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEnti
 
 ```
 
+<br>
 
 
-## Repository to repository dependance ##
+**Implementing a concrete repository with no encapsulation**
+
+``` c#
+
+public class BookRepository : RepositoryBase<Book>, IBooks
+{
+	public BookRepository(BookshopDbContext dbContext) : base(dbContext) { }
+}
+
+```
+
+<br>
+
+
+**Implementing a concrete repository with encapsulation**
+
+``` c#
+
+public class BookRepository : RepositoryBase<Book>, IBooks
+{
+	public BookRepository(BookshopDbContext dbContext) : base(dbContext) { }
+
+	public IEnumerable<Book> GetBookByAuthor(Author author)
+	{
+		return Set.Include(b => b.Authors).AsNoTracking().Where(b => b.Authors.All(a => a.Id == author.Id));
+	}
+}
+
+```
+
+
+<br>
+
+
+## Repository to repository dependency ##
  
 Some times, a repository can be in need of CRUD that is another repository responsibility. A common mistake is to instanciate the other repository from within the repository itself. If you do that, [inversion of control](http://en.wikipedia.org/wiki/Inversion_of_control) will be broken and mocking or faking for test will not work. A better approach is to dependency inject the dependant repository in construction by the IoC framework. Now, suppose RepositoryA is dependant on RepositoryB, the construct of Repository can be done like this:
 
