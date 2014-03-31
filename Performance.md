@@ -61,6 +61,10 @@ SELECT
 In this example there where only a few columns, but with tables with many columns or with many relations, selecting all columns all the time will have a huge performance hit. When relations are included in the query, all the related columns are included.
 
 
+## Avoid calling database to often with eager loading ##
+
+(ToDo)
+
 ## Track changes only when you need it ##
 
 One of the biggest performance hits in EF is change tracking. Entity Framework caches the DbContext and keep tracks of the entity state.   
@@ -78,13 +82,41 @@ var matches = bookRepository.Set.AsNoTracking().ToList().Where(b => b.Title.Cont
 
 These methods execute much faster than adding or removing a single object at a time because, by default, Entity Framework calls DetectChanges in each Add and Remove method. With the Range methods, you can handle multiple objects while DetectChanges is called only once, improving performance dramatically. 
 
-## Use TPH (Table per Hierarchy) (Code First) ##
+## Map class-composition to complex types to avoid database relations (Code First) ##
 
 (ToDo)
 
-## Database indexes ##
+## Use TPH (Table per Hierarchy) to avoid database relations (Code First) ##
 
 (ToDo)
+
+## Create database indexes ##
+
+Some queries will benefit from [indexes](http://en.wikipedia.org/wiki/Database_index), a full table scan will take much longer time to execute than querying an index. This is especially true for queries with multiple joins. [Analyse queries](http://technet.microsoft.com/en-us/library/ms191227(v=sql.105).aspx) to find which one who will benefit from indexes. 
+
+Creating a view in EF can be done fluent api this:
+
+``` c#
+public class BookMap : EntityTypeConfiguration<Book>
+{
+	public BookMap()
+	{
+		HasIndex(c => c.Publisher);
+	}
+}
+```
+
+Note: In Code First since version 6.01, EF will by default create indexes for all foreign keys. If you want to turn this feature of, you can remove the convention like this: 
+
+``` c#
+protected override void OnModelCreating(DbModelBuilder modelBuilder)
+{
+    modelBuilder.Conventions.Remove<ForeignKeyIndexConvention>();
+}
+```
+
+
+
 
 ## Database views and stored procedures ##
 

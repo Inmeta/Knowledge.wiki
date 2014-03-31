@@ -1,7 +1,7 @@
 **General**
 
-- [Repositories](Repositories)
-- [[Performance|Performance]]
+- [Repositories](Entity-Framework.Repositories)
+- [Performance](Entity-Framework.Performance)
 - Unit Testing
 	- Code First
 	- Model-/Db First
@@ -16,7 +16,7 @@
 **Code First**
 
 - Domain Modelling
-- Mapping
+- [Mapping](Entity-Framework.Mapping)
 - Stored Procedures
 - Views
 - Code First Migrations

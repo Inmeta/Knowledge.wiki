@@ -45,7 +45,6 @@ All of these implementations implements Unit of Work, and all rely on DbContext 
 
 **The generic repository baseclass**
 ``` c#
-
 public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEntity : class
 {
 	private readonly DbContext dbContext;
@@ -79,7 +78,6 @@ public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEnti
 		dbContext.SaveChanges();
 	}
 }
-
 ```
 
 <br>
@@ -88,12 +86,10 @@ public abstract class RepositoryBase<TEntity> : IRepository<TEntity> where TEnti
 **Implementing a concrete repository with no encapsulation**
 
 ``` c#
-
 public class BookRepository : RepositoryBase<Book>, IBooks
 {
 	public BookRepository(BookshopDbContext dbContext) : base(dbContext) { }
 }
-
 ```
 
 <br>
@@ -102,7 +98,6 @@ public class BookRepository : RepositoryBase<Book>, IBooks
 **Implementing a concrete repository with encapsulation**
 
 ``` c#
-
 public class BookRepository : RepositoryBase<Book>, IBooks
 {
 	public BookRepository(BookshopDbContext dbContext) : base(dbContext) { }
@@ -112,7 +107,6 @@ public class BookRepository : RepositoryBase<Book>, IBooks
 		return Set.Include(b => b.Authors).AsNoTracking().Where(b => b.Authors.All(a => a.Id == author.Id));
 	}
 }
-
 ```
 
 
@@ -125,7 +119,6 @@ Some times, a repository can be in need of CRUD that is another repository respo
 
 
 ``` c#
-
 public class RepositoryA : RepositoryBase<A>
 {
 	RepositoryB repositoryB; 
@@ -142,7 +135,6 @@ public class RepositoryA : RepositoryBase<A>
 		...
 	}
 }
-
 ```
 
 In the bootstrapping of the IoC container, simply register both repositories. Unity IoC framework will automatically inject the repository in the constructor.

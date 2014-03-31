@@ -18,9 +18,10 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Best Practice", "Best Practice", "{0C534B97-BAE2-42F0-83C9-C7FFDA127E6A}"
 	ProjectSection(SolutionItems) = preProject
 		Best-Practices.md = Best-Practices.md
+		Entity-Framework.Mapping.md = Entity-Framework.Mapping.md
 		Entity-Framework.md = Entity-Framework.md
-		Performance.md = Performance.md
-		Repositories.md = Repositories.md
+		Entity-Framework.Performance.md = Entity-Framework.Performance.md
+		Entity-Framework.Repositories.md = Entity-Framework.Repositories.md
 	EndProjectSection
 EndProject
 Global
