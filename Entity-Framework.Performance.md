@@ -115,9 +115,10 @@ protected override void OnModelCreating(DbModelBuilder modelBuilder)
 }
 ```
 
-
-
-
 ## Database views and stored procedures ##
 
 (ToDo)
+
+## Profiling ##
+
+If your application is an MVC application using Code First, you can use [StackEchanges's Miniprofiler](https://code.google.com/p/mvc-mini-profiler/). Scott Hanselman describes this tool in his blog at: http://www.hanselman.com/blog/NuGetPackageOfTheWeek9ASPNETMiniProfilerFromStackExchangeRocksYourWorld.aspx. 
