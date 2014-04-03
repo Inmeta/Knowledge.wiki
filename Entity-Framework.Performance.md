@@ -58,7 +58,7 @@ SELECT
     WHERE [Extent1].[Name] LIKE N'%Hitchhiker''s%'
 ``` 
 
-In this example there where only a few columns, but with tables with many columns or with many relations, selecting all columns all the time will have a huge performance hit. When relations are included in the query, all the related columns are included.
+In this example there where only a few columns, but with tables with many columns or many relations, selecting all columns all the time can have a huge performance hit. When relations are included in the query, all the related columns are included. Since the selected data will be transmitted over the _network_, scenarios with slow network connections or scenarios with many clients at the same time will especially benefit from selecting only the data you actually need. 
 
 
 ## Avoid calling database to often with eager loading ##
