@@ -27,14 +27,14 @@ Open the file in Notepad, and add the following section:
  This will ensure that when you use the command line, the Visual Studio diff/merge tool will be used, and you should avoid the dreaded ">>>HEAD" tags in your files. 
 
 NOTE1:  This require that VS is in your path. It should be for VS command prompts, and Action command line, but if you get issues here, add the full path which shoule be something like
-`C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\vsdiffmerge.exe`
+`%VSINSTALLDIR%Common7\IDE\vsdiffmerge.exe`
 
-    [difftool "sourcetree"]
-    cmd = "'C:/Program Files (x86)/Microsoft Visual Studio 12.0/Common7/IDE/vsdiffmerge.exe' $LOCAL $REMOTE //t "
+    [difftool "vsdiffmerge"]
+    cmd = "'%VSINSTALLDIR%Common7/IDE/vsdiffmerge.exe' $LOCAL $REMOTE //t "
     keepbackup = false
     trustexistcode = true
-    [mergetool "sourcetree"]
-    cmd = "'C:/Program Files (x86)/Microsoft Visual Studio 12.0/Common7/IDE/vsdiffmerge.exe' $REMOTE $LOCAL $BASE $MERGED //m "
+    [mergetool "vsdiffmerge"]
+    cmd = "'%VSINSTALLDIR%/Common7/IDE/vsdiffmerge.exe' $REMOTE $LOCAL $BASE $MERGED //m "
     keepbackup = false
     trustExitCode = true
   
