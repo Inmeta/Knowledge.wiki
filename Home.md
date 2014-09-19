@@ -15,6 +15,8 @@ On this wiki you will find the public Inmeta Knowledgebase, how-to guides, best 
 
 [[NuGet Setup]] How to set up Nuget in a VS Solution for automatic restore
 
+[[Git]] On Git practices
+
 [[Best Practices]] Best practices for frameworks and API's.
 
 
