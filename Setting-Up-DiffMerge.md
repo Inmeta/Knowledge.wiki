@@ -39,13 +39,11 @@ NOTE1:  This require that VS is in your path. It should be for VS command prompt
     trustExitCode = true
   
 
-NOTE2:  If you do prefer another diff tool, SourceTree supports Beyond Compare, KDiff3 and a bunch of others Out-Of-The-Box. 
-
 Thanks to [Gian Maria Ricci](http://www.codewrecks.com/blog/) for the discussions about this, see his [blogpost](http://www.codewrecks.com/blog/index.php/2013/03/19/how-to-configure-diff-and-merge-tool-in-visual-studio-git-tools/) about this, and you can download his [setup](https://onedrive.live.com/?cid=288FBF38C031D5F3&id=288FBF38C031D5F3%2150350) here.
 
 # Setting up Diff and Merge for SourceTree #
 
-The commands above will not affect the SourceTree application.
+The commands above will not affect the SourceTree application.   SourceTree supports Beyond Compare, KDiff3 and a bunch of others Out-Of-The-Box.  But if you want the Visual Studio diffmerge tool to open up when using SourceTree, follow the instructions below:
 
 To set the same there, open up Tools/Options and choose the Diff tab.
 
