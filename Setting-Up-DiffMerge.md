@@ -41,7 +41,7 @@ NOTE1:  This require that VS is in your path. It should be for VS command prompt
 
 NOTE2:  If you do prefer another diff tool, SourceTree supports Beyond Compare, KDiff3 and a bunch of others Out-Of-The-Box. 
 
-Thanks to [Gian Maria Ricci]([http://www.codewrecks.com/blog/](http://www.codewrecks.com/blog/)) for the discussions about this, see his [blogpost]([http://www.codewrecks.com/blog/index.php/2013/03/19/how-to-configure-diff-and-merge-tool-in-visual-studio-git-tools/](http://www.codewrecks.com/blog/index.php/2013/03/19/how-to-configure-diff-and-merge-tool-in-visual-studio-git-tools/)) about this, and you can download his [setup]([https://onedrive.live.com/?cid=288FBF38C031D5F3&id=288FBF38C031D5F3%2150350](https://onedrive.live.com/?cid=288FBF38C031D5F3&id=288FBF38C031D5F3%2150350)) here.
+Thanks to [Gian Maria Ricci](http://www.codewrecks.com/blog/](http://www.codewrecks.com/blog/) for the discussions about this, see his [blogpost](http://www.codewrecks.com/blog/index.php/2013/03/19/how-to-configure-diff-and-merge-tool-in-visual-studio-git-tools/](http://www.codewrecks.com/blog/index.php/2013/03/19/how-to-configure-diff-and-merge-tool-in-visual-studio-git-tools/) about this, and you can download his [setup](https://onedrive.live.com/?cid=288FBF38C031D5F3&id=288FBF38C031D5F3%2150350) here.
 
 # Setting up Diff and Merge for SourceTree #
 
