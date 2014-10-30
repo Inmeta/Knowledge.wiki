@@ -7,13 +7,21 @@ To set up multiple nuget repositories, add a .NuGet folder with a single nuget.c
 
 `<?xml version="1.0" encoding="utf-8"?>
 <configuration>
+
   <solution>
+
     <add key="disableSourceControlIntegration" value="true" />
+
   </solution>
+
   <packageSources>
+
     <add key="NuGet official package source" value="http://nuget.org/api/v2/" />
+
     <add key="OurInternal" value="http://internal.nugetserver.url/nuget" />
+
   </packageSources>
+
 </configuration>`
 
 The first solution tag is for TFS VC, and prevents the packages folder being added to source control. If you use Git, you can skip this setting.
