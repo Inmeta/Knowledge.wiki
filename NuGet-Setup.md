@@ -4,7 +4,7 @@ Note:  NuGet 2.7 and VS/TFS 2013 changes the rules of the game. You no longer ne
 You should also convert older setups to not use the old procedure, follow the guidelines in this article:  http://geekswithblogs.net/terje/archive/2014/06/11/converting-projects-to-use-automatic-nuget-restore.aspx 
 
 To set up multiple nuget repositories, add a .NuGet folder with a single nuget.config, 
-
+![NuGet-Setup](NuGet-Setup_images\NuGet-Setup.png)
 
 
 Download the skeleton here:  https://gist.github.com/OsirisTerje/49c23c5b5fd2c2489e76 
