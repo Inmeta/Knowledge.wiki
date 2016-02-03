@@ -1,7 +1,6 @@
-
 # Setting up Diff and Merge for Git command line #
 
-Go to your C:\Users\\<username\>  directory.
+Go to your `C:\Users\<username>\`  directory.
 There will probably already be a **.gitconfig** file located there. If not, create one. That file is "global" to all your local repositories. 
 
 Open the file in Notepad, and add the following section:
