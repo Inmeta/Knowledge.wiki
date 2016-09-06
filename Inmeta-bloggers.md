@@ -1,4 +1,3 @@
-* [Dervis Mansuroglu - Senior Software Engineer, Java](http://blog.dervis.nu)
 * [Glenn Bech - Java evangelist](http://www.glennbech.com)
 * [Jakob Ehn - ALM MVP, ALM Ranger](http://geekswithblogs.net/jakob)
 * [David Blomqvist - Architect, Scrum Master](http://geekswithblogs.net/blomqvist)
